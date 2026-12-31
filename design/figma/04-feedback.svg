@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1000" viewBox="0 0 1440 1000">
+  <rect width="1440" height="1000" fill="#f7f6f2"/>
+  <rect width="246" height="1000" fill="#fbfaf7"/>
+  <path d="M245 0v1000" stroke="#e9e6df"/>
+  <g transform="translate(27 27)">
+    <rect width="38" height="38" rx="12" fill="#5d5ab9"/>
+    <path d="M10 12h8a5 5 0 0 1 5 5v12a5 5 0 0 0-5-5h-8zM28 12h-5a5 5 0 0 0-5 5v12a5 5 0 0 1 5-5h5z" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/>
+    <text x="49" y="16" fill="#24233a" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700">UPSC</text>
+    <text x="49" y="32" fill="#7773c9" font-family="Georgia,serif" font-size="13" font-style="italic">Answer Evaluator</text>
+  </g>
+  <text x="27" y="113" fill="#9995a1" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.4">YOUR STUDY DESK</text>
+  <circle cx="44" cy="156" r="8" fill="none" stroke="#888592" stroke-width="1.5"/>
+  <path d="M44 152v8m-4-4h8" stroke="#888592" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="63" y="160" fill="#73717d" font-family="Inter,Arial,sans-serif" font-size="13">New evaluation</text>
+  <path d="M36 192h16v13H36zM39 188h10" fill="none" stroke="#888592" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="m39 201 3-3 3 2 4-5" fill="none" stroke="#888592" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="63" y="203" fill="#73717d" font-family="Inter,Arial,sans-serif" font-size="13">History &amp; progress</text>
+  <path d="M27 760h192" stroke="#e9e6df"/>
+  <circle cx="43" cy="798" r="16" fill="#edeaf7"/>
+  <text x="43" y="802" text-anchor="middle" fill="#5d5ab9" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700">S</text>
+  <text x="69" y="796" fill="#333244" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="600">Your study space</text>
+  <text x="69" y="813" fill="#9995a1" font-family="Inter,Arial,sans-serif" font-size="10">Private practice</text>
+  <text x="27" y="956" fill="#aaa7b1" font-family="Inter,Arial,sans-serif" font-size="10">MADE FOR STEADY PROGRESS</text>
+  <g transform="translate(286 0)">
+    <path d="M0 70h1154" stroke="#e9e6df"/>
+    <text x="0" y="43" fill="#7e7b87" font-family="Inter,Arial,sans-serif" font-size="12">Your feedback is ready</text>
+    <circle cx="1070" cy="34" r="18" fill="#eeedf8"/>
+    <path d="M1064 35a7 7 0 1 0 9-9 7 7 0 0 1-9 9" fill="#7773c9"/>
+    <circle cx="1124" cy="34" r="18" fill="#ebe8e1"/>
+    <text x="1124" y="38" text-anchor="middle" fill="#6c6874" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="700">S</text>
+    <text x="0" y="129" fill="#8a6e54" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.6">A STRONG FOUNDATION TO BUILD ON</text>
+    <text x="0" y="177" fill="#28273d" font-family="Georgia,serif" font-size="37" font-weight="600">A thoughtful answer, getting sharper.</text>
+    <text x="0" y="206" fill="#777482" font-family="Inter,Arial,sans-serif" font-size="13">Discuss the role of urban local bodies in building climate-resilient cities…</text>
+    <rect x="890" y="145" width="118" height="39" rx="9" fill="#fff" stroke="#e4e1e9"/>
+    <path d="M910 158h13v13h-13zM913 155h13v13" fill="none" stroke="#797583" stroke-width="1.4"/>
+    <text x="959" y="169" text-anchor="middle" fill="#575561" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600">Copy feedback</text>
+    <rect x="1018" y="145" width="114" height="39" rx="9" fill="#5d5ab9"/>
+    <text x="1075" y="169" text-anchor="middle" fill="#fff" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600">＋  New answer</text>
+    <g transform="translate(0 237)">
+      <rect width="1132" height="203" rx="16" fill="#fff" stroke="#e9e6df"/>
+      <rect x="19" y="20" width="72" height="26" rx="13" fill="#f0eff9"/>
+      <text x="55" y="37" text-anchor="middle" fill="#5d5ab9" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="700">GS2  ·  10 MARKS</text>
+      <text x="28" y="83" fill="#84818e" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1">YOUR OVERALL SCORE</text>
+      <text x="28" y="141" fill="#28273d" font-family="Georgia,serif" font-size="48" font-weight="600">7.2<tspan fill="#aaa7b1" font-size="22"> / 10</tspan></text>
+      <text x="29" y="171" fill="#43836e" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600">A solid answer with a clear line of argument.</text>
+      <circle cx="1007" cy="101" r="58" fill="none" stroke="#efedf3" stroke-width="11"/>
+      <circle cx="1007" cy="101" r="58" fill="none" stroke="#7773c9" stroke-width="11" stroke-dasharray="263 365" stroke-linecap="round" transform="rotate(-90 1007 101)"/>
+      <text x="1007" y="99" text-anchor="middle" fill="#302f46" font-family="Georgia,serif" font-size="25" font-weight="600">72%</text>
+      <text x="1007" y="119" text-anchor="middle" fill="#9895a0" font-family="Inter,Arial,sans-serif" font-size="9">RUBRIC SCORE</text>
+      <path d="M26 187h1080" stroke="#eeeaf0"/>
+      <text x="29" y="198" fill="#8c8895" font-family="Inter,Arial,sans-serif" font-size="9">Content accuracy is a strength. Next, bring in a wider range of perspectives.</text>
+    </g>
+    <g transform="translate(0 463)">
+      <rect width="694" height="310" rx="15" fill="#fff" stroke="#e9e6df"/>
+      <text x="25" y="39" fill="#898692" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1">THE RUBRIC, AT A GLANCE</text>
+      <text x="25" y="69" fill="#302f46" font-family="Georgia,serif" font-size="21" font-weight="600">What’s working—and what’s next</text>
+      <g font-family="Inter,Arial,sans-serif">
+        <text x="26" y="111" fill="#555260" font-size="11">Directive adherence</text><text x="658" y="111" text-anchor="end" fill="#47455b" font-size="11" font-weight="600">8.0 / 10</text>
+        <rect x="26" y="120" width="632" height="5" rx="2.5" fill="#f0eef2"/><rect x="26" y="120" width="505" height="5" rx="2.5" fill="#82a992"/>
+        <text x="26" y="151" fill="#555260" font-size="11">Introduction</text><text x="658" y="151" text-anchor="end" fill="#47455b" font-size="11" font-weight="600">7.5 / 10</text>
+        <rect x="26" y="160" width="632" height="5" rx="2.5" fill="#f0eef2"/><rect x="26" y="160" width="474" height="5" rx="2.5" fill="#82a992"/>
+        <text x="26" y="191" fill="#555260" font-size="11">Content accuracy</text><text x="658" y="191" text-anchor="end" fill="#47455b" font-size="11" font-weight="600">8.5 / 10</text>
+        <rect x="26" y="200" width="632" height="5" rx="2.5" fill="#f0eef2"/><rect x="26" y="200" width="537" height="5" rx="2.5" fill="#82a992"/>
+        <text x="26" y="231" fill="#555260" font-size="11">Multidimensionality</text><text x="658" y="231" text-anchor="end" fill="#47455b" font-size="11" font-weight="600">5.5 / 10</text>
+        <rect x="26" y="240" width="632" height="5" rx="2.5" fill="#f0eef2"/><rect x="26" y="240" width="348" height="5" rx="2.5" fill="#d6aa73"/>
+        <text x="26" y="271" fill="#555260" font-size="11">Structure &amp; presentation</text><text x="658" y="271" text-anchor="end" fill="#47455b" font-size="11" font-weight="600">7.0 / 10</text>
+        <rect x="26" y="280" width="632" height="5" rx="2.5" fill="#f0eef2"/><rect x="26" y="280" width="442" height="5" rx="2.5" fill="#82a992"/>
+      </g>
+      <rect x="712" width="420" height="310" rx="15" fill="#fff" stroke="#e9e6df"/>
+      <text x="738" y="39" fill="#898692" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1">YOUR NEXT STEP</text>
+      <circle cx="1080" cy="39" r="18" fill="#f4eee5"/>
+      <path d="M1080 30v9l6 4" fill="none" stroke="#b48555" stroke-width="1.7" stroke-linecap="round"/>
+      <text x="738" y="82" fill="#302f46" font-family="Georgia,serif" font-size="21" font-weight="600">Add one more lens.</text>
+      <text x="738" y="113" fill="#777482" font-family="Inter,Arial,sans-serif" font-size="11">You explain the governance role well. Make the</text>
+      <text x="738" y="132" fill="#777482" font-family="Inter,Arial,sans-serif" font-size="11">answer richer with one community or climate</text>
+      <text x="738" y="151" fill="#777482" font-family="Inter,Arial,sans-serif" font-size="11">justice perspective.</text>
+      <path d="M738 174h368" stroke="#eeeaf0"/>
+      <text x="738" y="202" fill="#7773c9" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="700">TRY THIS IN YOUR NEXT ANSWER</text>
+      <rect x="738" y="218" width="368" height="67" rx="10" fill="#f7f6fb"/>
+      <text x="754" y="243" fill="#555260" font-family="Inter,Arial,sans-serif" font-size="11">“Who is most affected—and whose voice is</text>
+      <text x="754" y="262" fill="#555260" font-family="Inter,Arial,sans-serif" font-size="11">missing from this policy conversation?”</text>
+    </g>
+    <g transform="translate(0 795)">
+      <rect width="1132" height="80" rx="13" fill="#eeedf8"/>
+      <circle cx="40" cy="40" r="19" fill="#fff"/>
+      <path d="m33 40 5 5 9-11" fill="none" stroke="#625fba" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="72" y="34" fill="#4e4b91" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700">KEEP THIS</text>
+      <text x="72" y="54" fill="#49475a" font-family="Inter,Arial,sans-serif" font-size="12">Your introduction defines the issue clearly. Keep that direct opening.</text>
+      <path d="M722 18v44" stroke="#d5d2e8"/>
+      <text x="750" y="34" fill="#4e4b91" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700">WORD COUNT</text>
+      <text x="750" y="54" fill="#49475a" font-family="Inter,Arial,sans-serif" font-size="12">143 words  ·  right on target for a 10-mark answer</text>
+    </g>
+    <text x="0" y="915" fill="#aaa7b1" font-family="Inter,Arial,sans-serif" font-size="10">PRACTICE GUIDANCE, NOT AN OFFICIAL UPSC SCORE</text>
+  </g>
+</svg>
