@@ -2,6 +2,65 @@
 
 A public, single-project study app for UPSC CSE Mains answer practice. It combines a React/Vite interface, FastAPI serverless API, Anthropic Claude evaluations, and Neon Postgres persistence. Handwritten page images are compressed in the browser, transcribed one page at a time, and never saved to the database or disk.
 
+## Features
+
+- Evaluate typed or handwritten answers for GS1, GS2, GS3, GS4, Essay, and Optional papers.
+- Transcribe handwritten pages individually, review the transcript, and retry pages that fail.
+- Get a weighted score, dimension-by-dimension feedback, factual flags, missing points, and actionable suggestions.
+- Browse saved evaluations and view score trends and areas to improve.
+- Switch between light and dark themes.
+
+Scores are practice guidance, not official UPSC marks. Calibrate the model against answers reviewed by trusted mentors before relying on its feedback.
+
+## Architecture
+
+```mermaid
+flowchart LR
+    Browser["React + Vite frontend"]
+    API["FastAPI API"]
+    Claude["Anthropic Claude"]
+    DB[("Neon Postgres")]
+
+    Browser -->|"typed answer or compressed page image"| API
+    API -->|"transcription or evaluation request"| Claude
+    Claude -->|"transcript or structured feedback"| API
+    API -->|"save evaluations and rate limits"| DB
+    API -->|"JSON response"| Browser
+```
+
+### Request flow
+
+1. The browser collects the question, subject, marks, optional reference points, and answer. For handwritten answers, it resizes and compresses each page in the browser, then sends pages to `POST /api/transcribe` one at a time. The resulting transcript can be reviewed before evaluation.
+2. The browser sends the answer text to `POST /api/evaluate`. The FastAPI backend validates the request, counts words, checks per-IP usage limits, and calls Claude using the server-side `ANTHROPIC_API_KEY`.
+3. The backend validates Claude's structured response, calculates the weighted score across seven evaluation dimensions, and stores the answer and result in Postgres.
+4. The frontend uses the saved result for the evaluation detail, history, and progress views.
+
+Uploaded images are handled in memory by the API and are not persisted. The answer text, transcript, question, optional reference points, and evaluation results are stored in the database. Since the app has no authentication, saved evaluations are shared with anyone who can access the app.
+
+### Components
+
+| Component | Responsibility |
+| --- | --- |
+| `frontend/` | React single-page app, image preparation, evaluation flow, history, and progress views. Vite serves it during local development; Nginx serves the production build in Docker. |
+| `api/index.py` | FastAPI routes, input validation, score normalization, persistence, and rate-limit enforcement. |
+| `api/_lib/claude_client.py` and `api/_lib/prompts.py` | Server-side Claude transcription and evaluation requests, prompt definitions, retries, and response parsing. |
+| `api/_lib/models.py` and `api/_lib/db.py` | SQLAlchemy models and Postgres connections. The `evaluations` table stores submissions and results; `rate_limits` tracks usage windows. |
+| Neon Postgres | Persistent evaluation history and per-IP rate-limit counters. |
+| Anthropic Claude | Handwriting transcription and answer evaluation. The API key remains on the backend. |
+
+### API overview
+
+| Route | Purpose |
+| --- | --- |
+| `GET /api/health` | Health check. |
+| `GET /api/config` | Returns client configuration, including the maximum page count. |
+| `POST /api/transcribe` | Transcribes one uploaded handwritten page. |
+| `POST /api/evaluate` | Evaluates an answer and saves the result. |
+| `GET /api/evaluations` | Lists saved evaluations; supports subject filtering and pagination. |
+| `GET /api/evaluations/{id}` | Returns a saved evaluation. |
+| `DELETE /api/evaluations/{id}` | Deletes a saved evaluation. |
+| `GET /api/stats` | Returns aggregate scores and progress metrics. |
+
 ## Prerequisites
 
 - Python 3.11
