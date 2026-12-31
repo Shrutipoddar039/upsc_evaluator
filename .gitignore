@@ -1,4 +1,5 @@
 .env
+session-cookie-test.txt
 .venv/
 .vercel/
 __pycache__/
